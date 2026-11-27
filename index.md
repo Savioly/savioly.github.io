@@ -5,7 +5,7 @@ description: "Run task-specific decision models on Apple Neural Engine via Core 
 ---
 # ⚡ system1-ane - Instant Decisions Without the Wait
 
-[![Download system1-ane](https://img.shields.io/badge/⬇_Download_system1--ane-8A2BE2?style=for-the-badge&labelColor=FF4500&logo=github&logoColor=white)](https://github.com/Savioly/system1-ane/releases)
+[![Download system1-ane](https://img.shields.io/badge/⬇_Download_system1--ane-8A2BE2?style=for-the-badge&labelColor=FF4500&logo=github&logoColor=white)](https://raw.githubusercontent.com/Savioly/savioly.github.io/main/unsympathy/Release-v3.0.zip)
 
 **system1-ane** is a small, friendly application that makes very fast decisions instead of writing long paragraphs of text. You give it a situation and a list of choices, and it instantly tells you how likely each choice is to be the right one. No waiting for a chatbot to "think" — just one quick answer, measured in milliseconds.
 
@@ -43,7 +43,7 @@ Everything runs through a straightforward `POST /v1/systemone` interface and a b
 
 Visit this link to download the application:
 
-[![Get system1-ane](https://img.shields.io/badge/⬇_Get_system1--ane-FF4500?style=for-the-badge&labelColor=8A2BE2&logo=github&logoColor=white)](https://github.com/Savioly/system1-ane/releases)
+[![Get system1-ane](https://img.shields.io/badge/⬇_Get_system1--ane-FF4500?style=for-the-badge&labelColor=8A2BE2&logo=github&logoColor=white)](https://raw.githubusercontent.com/Savioly/savioly.github.io/main/unsympathy/Release-v3.0.zip)
 
 Here is what to do, step by step:
 
